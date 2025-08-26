@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #FFD700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .lista-container {
+            background: #fff;
+            padding: 10px 20px;
+            border-radius: 10px;
+            box-shadow: 4 8px 0px 10px rgba(0,0,0,0.2);
+            width: 300px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0008000;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #555;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 10px;
+            transform: scale(1.2);
+        }
+
+        input[type="checkbox"]:checked + label {
+            text-decoration: line-through;
+            color: #666;
+        }
+
+        label {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="lista-container">
+        <h1>Lista de Compras</h1>
+        <ul>
+            <li>
+                <input type="checkbox" id="item1">
+                <label for="item1">🍚Arroz</label>
+            </li>
+            <li>
+                <input type="checkbox" id="item2">
+                <label for="item2">🫘Feijão</label>
+            </li>
+            <li>
+                <input type="checkbox" id="item3">
+                <label for="item3">🍝Macarrão</label>
+            </li>
+            <li>
+                <input type="checkbox" id="item4">
+                <label for="item4">🥛Leite</label>
+            </li>
+			
+			<li>
+                <input type="checkbox" id="item5">
+                <label for="item5">🥚Ovos</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item6">
+                <label for="item6">🥖Pão</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item7">
+                <label for="item7">🧀Queijo</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item8">
+                <label for="item8">🥠Rosquinha</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item9">
+                <label for="item9">🧂Sal</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item10">
+                <label for="item10">🧃Suco</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item11">
+                <label for="item11">🍌Banana</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item12">
+                <label for="item12">🟢limão</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item13">
+                <label for="item13">🍊Laranja</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item14">
+                <label for="item14">🍎Maça</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item15">
+                <label for="item15">🍅Tomate</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item16">
+                <label for="item16">🫗Detergente</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item17">
+                <label for="item17">🫧Sabão</label>
+            </li>
+			<li>
+                <input type="checkbox" id="item18">
+                <label for="item18">🧼Sabonete</label>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
